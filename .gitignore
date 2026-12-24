@@ -1,0 +1,7 @@
+# Datasets
+data/raw/
+data/processed/
+
+# Dataset files
+*.json
+*.csv
