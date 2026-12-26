@@ -1,7 +1,17 @@
-# Datasets
+# Raw and processed datasets
 data/raw/
 data/processed/
 
 # Dataset files
 *.json
-*.csv
+
+# Model checkpoints
+*.safetensors
+pytorch_model.bin
+
+# Python / Jupyter temporary files
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment files
+.env
