@@ -1,0 +1,8 @@
+Emotion,Baseline,Optimized,Hybrid
+Sadness,0.5,0.35,0.5
+Surprise,0.5,0.45,0.45
+Fear,0.5,0.35,0.5
+Anger,0.5,0.5,0.5
+Neutral,0.5,0.25,0.5
+Trust,0.5,0.4,0.4
+Joy,0.5,0.3,0.3

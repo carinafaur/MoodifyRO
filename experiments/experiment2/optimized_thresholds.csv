@@ -1,0 +1,8 @@
+Emotion,Best_Threshold
+Sadness,0.35
+Surprise,0.45
+Fear,0.35
+Anger,0.5
+Neutral,0.25
+Trust,0.4
+Joy,0.3
