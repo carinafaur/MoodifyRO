@@ -1,0 +1,8 @@
+Emotion,Baseline TP,Optimized TP,Baseline FP,Optimized FP,Baseline FN,Optimized FN
+Sadness,113,124,29,43,51,40
+Surprise,51,53,29,33,36,34
+Fear,61,70,25,33,37,28
+Anger,105,105,29,29,40,40
+Neutral,126,148,71,117,84,62
+Trust,39,42,34,37,55,52
+Joy,93,98,21,27,35,30
